@@ -1,0 +1,30 @@
+use dataanalyst;
+
+CREATE TABLE customers (
+customer_id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(100),
+email varchar(50),
+age int,
+phone varchar(15),
+is_active boolean,
+signup_date date,
+created_at datetime,
+total_spent decimal(10,2)
+);
+
+
+-- Inserting a Single Row
+
+INSERT INTO customers
+(name, email, age, phone, is_active, signup_date, created_at, total_spent)
+VALUES
+('Amit Sharma', 'amit@gmail.com', 28, '9876543210', TRUE, '2025-01-10', '2025-01-10 10:30:00', 12000.50);
+
+select * from customers;
+
+-- Inserting Multiple Rows
+INSERT INTO customers
+(name, email, age, phone, is_active, signup_date, created_at, total_spent)
+VALUES
+('Neha Verma', 'neha@gmail.com', 25, '9123456789', TRUE, '2025-01-12', '2025-01-12 09:15:00', 5400.00),
+('Rahul Khan', 'rahul@gmail.com', 32, '9988776655', FALSE, '2025-01-15', '2025-01-15 14:20:00', 0.00);
